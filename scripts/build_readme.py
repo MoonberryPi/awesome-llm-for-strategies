@@ -464,6 +464,7 @@ Multi-Agent Social Simulation and Synthetic Societies|Generative agents and soci
 Multi-Agent Social Simulation and Synthetic Societies|Generative agents and social simulation platforms|GenSim: A General Social Simulation Platform with Large Language Model based Agents
 Multi-Agent Social Simulation and Synthetic Societies|Generative agents and social simulation platforms|SocioVerse: A World Model for Social Simulation Powered by LLM Agents and A Pool of 10 Million Real-World Users
 Multi-Agent Social Simulation and Synthetic Societies|Generative agents and social simulation platforms|Social Simulacra: Creating Populated Prototypes for Social Computing Systems
+Multi-Agent Social Simulation and Synthetic Societies|Generative agents and social simulation platforms|Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations
 Multi-Agent Social Simulation and Synthetic Societies|Synthetic populations and human samples|Out of One, Many: Using Language Models to Simulate Human Samples
 Multi-Agent Social Simulation and Synthetic Societies|Synthetic populations and human samples|Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies
 Multi-Agent Social Simulation and Synthetic Societies|Synthetic populations and human samples|Generative Agent Simulations of 1,000 People

@@ -469,6 +469,7 @@ Generative agents, synthetic populations, and large-scale simulations of social 
 - [GenSim: A General Social Simulation Platform with Large Language Model based Agents](https://www.semanticscholar.org/paper/b60d60e04b2ab6fb1845101bdd3156651b12482d) (2024) - Curated; venue: North American Chapter of the Association for Computational Linguistics; citations: 41.
 - [SocioVerse: A World Model for Social Simulation Powered by LLM Agents and A Pool of 10 Million Real-World Users](https://www.semanticscholar.org/paper/8445acec53b5668d6fe0701513e99590be4233bb) (2025) - Curated; venue: arXiv.org; citations: 40.
 - [GA-S3: Comprehensive Social Network Simulation with Group Agents](https://aclanthology.org/2025.findings-acl.468.pdf) (2025) - Curated; venue: Annual Meeting of the Association for Computational Linguistics; citations: 16.
+- [Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations](https://aclanthology.org/2025.emnlp-main.1562/) (2025) - Curated; venue: Conference on Empirical Methods in Natural Language Processing; citations: n/a.
 
 #### Synthetic populations and human samples
 
